@@ -1,0 +1,162 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+/* Whole Navbar Background */
+.navbar {
+  background-color: #3b2f2a;
+  color: white;
+  font-family: Arial, sans-serif;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;        
+}
+
+/* ================= TOP ROW ================= */
+
+.top-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+  padding: 15px 20px;
+}
+
+/* Logo */
+.logo {
+  height: 85px;
+}
+
+/* Search Section */
+.search-container {
+  display: flex;
+  width: 50%;
+  height: 55px;
+}
+
+.search-container input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 6px 0 0 6px;
+  font-size: 16px;
+}
+
+.search-btn {
+  padding: 10px 15px;
+  border: none;
+  background-color: #5a4740;
+  color: white;
+  cursor: pointer;
+  border-radius: 0 6px 6px 0;
+}
+
+.search-btn:hover {
+  background-color: #342b28a8;
+}
+
+/* Account / Wishlist / Cart */
+.user-actions {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  text-align: center;
+}
+
+.action-items {
+  cursor: pointer;
+  font-size: 12px;
+  width:70px;
+  color: white;
+  text-decoration: none;
+}
+
+.action-item:hover {
+  color: #fae546;
+}
+
+.action-item {
+  position: relative; /* make badge position relative to this */
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -3px;       /* adjust vertical position */
+  right: -8px;     /* adjust horizontal position */
+  background-color: #FFEE94;
+  color: black;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 1px ;
+  border-radius: 50%;
+  min-width: 18px;
+  height: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ================= MAIN MENU ================= */
+
+.main-menu {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  padding: 25px 0;
+  border-top: 1px solid #5a4740;
+  align-items: center;
+}
+
+/* Menu Item */
+.menu-item {
+  position: relative;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: .9rem;
+  
+}
+
+.menu-item:hover {
+  color: #FFEE94;
+}
+
+/* Dropdown */
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #FFEE94;
+  min-width: 220px;
+  padding: 10px 0;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+}
+
+.dropdown a {
+  display: block;
+  padding: 8px 20px;
+  color: black;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.dropdown a:hover {
+  background-color: #3b2f2a;
+  color: #FFEE94;
+}
+
+/* Show dropdown on hover */
+.menu-item:hover .dropdown {
+  display: block;
+}
+
+/* Gift styling */
+.gift {
+  color: white;
+}

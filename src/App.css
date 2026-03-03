@@ -1,0 +1,152 @@
+/* storesa and location */
+.stores-section {
+  background-color: #FFF5E3;
+  padding: 30px 60px;
+  text-align: center;
+}
+
+.stores-title {
+  font-size: 38px;
+  font-weight: 700;
+  color: #2e1f15;
+  margin-bottom: 1px;
+}
+
+.stores-subtitle {
+  font-size: 20px;
+  margin-bottom: 30px;
+  color: #2e1f15;
+}
+
+.stores-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+
+.store-card {
+  position: relative;
+  width: 430px;
+}
+
+.store-image {
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+}
+
+.store-info {
+  background: #FBFBFB;
+  padding: 30px 40px 20px;
+  margin-top: -70px;
+  border-radius: 6px;
+  text-align: left;
+  /* image ko hide krne k lea */
+  position: relative;
+  z-index: 1;
+}
+
+.store-info h2 {
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #2e1f15;
+}
+
+.tagline {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.store-info a {
+  display: inline-block;
+  margin-bottom: 25px;
+  font-weight: 600;
+  color: #2e1f15;
+  text-decoration: underline;
+}
+
+.store-info p {
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+
+/* Testimonials part and stats bar */
+.stats-bar {
+  background-color: #FFEE94; 
+  display: flex;
+  justify-content: space-around;
+  justify-self: center;
+  align-items: center;
+  padding: 20px 0;
+  width: 80%;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-item h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+  color: #222;
+}
+
+.stat-item p {
+  margin-top: 5px;
+  font-size: 16px;
+  color: #333;
+}
+
+/* online shop  above footer */
+.online-shop {
+  background-color: #fff3e6;
+  text-align: center;
+  padding: 40px 40px;
+}
+
+.online-shop h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: black;
+}
+
+.online-shop .subtitle {
+  font-size: 18px;
+  color: black;
+  margin-bottom: 30px;
+}
+
+.shop-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+
+.shop-links a {
+  text-decoration: none;
+  color: #222;
+  max-width: 180px;
+}
+
+.shop-links img {
+  width: 104%;
+  height: 65px;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+
+.shop-links p {
+  font-size: 15px;
+  line-height: 1.4;
+}

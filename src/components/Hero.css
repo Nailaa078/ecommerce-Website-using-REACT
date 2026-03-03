@@ -1,0 +1,44 @@
+/* Main container */
+.hero-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding:190px 30px 50px;
+  background-color: #FDF5E7;   
+  gap: 20px;
+  height: 450px;
+}
+
+/* Left section */
+.hero-left {
+  flex: 1;
+}
+
+.hero-left h1 {
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #3b2a22;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 25px;  
+  margin-top: 20px;
+}
+
+/* Right section */
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-right img {
+  width: 120%;
+  max-width: 650px;
+  border-radius: 20px;
+  object-fit: cover;
+  
+}
